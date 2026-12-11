@@ -1,0 +1,9 @@
+[project]
+name = "demo-order-service"
+version = "0.1.0"
+description = "Order pricing, inventory reservation, and webhook verification service (AI Coding Harness Demo #1)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
